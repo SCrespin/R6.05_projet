@@ -1,31 +1,58 @@
 {
-  "name": "hapipal-boilerplate",
-  "version": "3.0.0",
-  "main": "lib/index.js",
-  "scripts": {
-    "start": "node server",
-    "test": "lab -a @hapi/code -L",
-    "lint": "eslint ."
-  },
-  "dependencies": {
-    "@hapi/boom": "9.x.x",
-    "@hapipal/haute-couture": "4.x.x",
-    "joi": "17.x.x"
-  },
-  "devDependencies": {
-    "@hapi/code": "8.x.x",
-    "@hapi/eslint-config-hapi": "13.x.x",
-    "@hapi/eslint-plugin-hapi": "4.x.x",
-    "@hapi/glue": "8.x.x",
-    "@hapi/hapi": "20.x.x",
-    "@hapi/lab": "24.x.x",
-    "@hapipal/confidence": "6.x.x",
-    "@hapipal/hpal": "3.x.x",
-    "@hapipal/hpal-debug": "2.x.x",
-    "@hapipal/toys": "3.x.x",
-    "babel-eslint": "10.x.x",
-    "dotenv": "8.x.x",
-    "eslint": "7.x.x",
-    "exiting": "6.x.x"
-  }
+    "name": "iut-project",
+    "version": "1.0.0",
+    "description": "",
+    "author": "",
+    "license": "ISC",
+    "main": "lib/index.js",
+    "directories": {
+        "lib": "lib",
+        "test": "test"
+    },
+    "scripts": {
+        "start": "node server",
+        "test": "lab -a @hapi/code -I \"__core-js_shared__,CSS,regeneratorRuntime,core\" -L",
+        "lint": "eslint ."
+    },
+    "dependencies": {
+        "@crespin/iut-encrypt": "file:../iut-encrypt",
+        "@hapi/boom": "^9.1.4",
+        "@hapi/jwt": "^3.2.3",
+        "@hapipal/haute-couture": "4.x.x",
+        "@hapipal/schmervice": "^3.0.0",
+        "@hapipal/schwifty": "6.x.x",
+        "amqplib": "^0.10.9",
+        "csv-stringify": "^6.6.0",
+        "exiting": "6.0.1",
+        "joi": "17.x.x",
+        "mysql": "^2.18.1",
+        "nodemailer": "^7.0.13",
+        "objection": "2.x.x",
+        "sqlite3": "5.0.2"
+    },
+    "peerDependencies": {
+        "knex": "0.21.x"
+    },
+    "devDependencies": {
+        "@hapi/code": "8.x.x",
+        "@hapi/eslint-config-hapi": "13.x.x",
+        "@hapi/eslint-plugin-hapi": "4.x.x",
+        "@hapi/glue": "8.x.x",
+        "@hapi/hapi": "20.x.x",
+        "@hapi/hoek": "9.x.x",
+        "@hapi/inert": "6.x.x",
+        "@hapi/lab": "23.x.x",
+        "@hapi/vision": "6.x.x",
+        "@hapipal/confidence": "6.x.x",
+        "@hapipal/hpal": "3.x.x",
+        "@hapipal/hpal-debug": "2.x.x",
+        "@hapipal/toys": "3.x.x",
+        "babel-eslint": "10.x.x",
+        "code": "^5.2.4",
+        "dotenv": "^8.6.0",
+        "eslint": "7.x.x",
+        "hapi-swagger": "14.x.x",
+        "knex": "^0.21.16",
+        "lab": "^18.0.2"
+    }
 }
